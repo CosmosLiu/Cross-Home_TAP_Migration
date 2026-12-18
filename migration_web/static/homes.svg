@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 208">
+<defs>
+  <linearGradient id="roof" x2=".2" y2="1"><stop stop-color="#78adff"/><stop offset=".52" stop-color="#4986fc"/><stop offset="1" stop-color="#2361db"/></linearGradient>
+  <linearGradient id="glass" x2=".38" y2="1"><stop stop-color="#2358b8"/><stop offset="1" stop-color="#86bdff"/></linearGradient>
+  <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#087f89"/><stop offset="1" stop-color="#54d7c9"/></linearGradient>
+  <linearGradient id="shade" x2=".9" y2="1"><stop stop-color="#84a9e8"/><stop offset="1" stop-color="#dceaff"/></linearGradient>
+  <linearGradient id="aqua" x2="1" y2="1"><stop stop-color="#81c9cd"/><stop offset="1" stop-color="#dcfbf5"/></linearGradient>
+  <linearGradient id="leaf" x2="1" y2=".2"><stop stop-color="#a0ebe2"/><stop offset="1" stop-color="#25b5a3"/></linearGradient>
+  <linearGradient id="spruce" x2="1" y2=".5"><stop stop-color="#badcff"/><stop offset="1" stop-color="#5796ee"/></linearGradient>
+  <filter id="blur" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <g id="base">
+    <path d="M45 138l152-68 183 71-148 66z" fill="currentColor" opacity=".08" filter="url(#blur)"/>
+    <path d="M50 116l168 73 174-78M56 159l160-72 167 73M90 177l160-72 104 47M134 182l155-70M90 135l125 55 141-62" fill="none" stroke="currentColor" opacity=".15" stroke-width=".8"/>
+    <path d="M83 131l124-55 151 61-125 60z" fill="currentColor" opacity=".2" filter="url(#blur)"/>
+    <path d="M98 126v6l135 61 110-51v-6" fill="currentColor" opacity=".35"/>
+    <path d="M98 126l110-49 135 59-110 51z" fill="white" stroke="currentColor" stroke-opacity=".4"/>
+    <path d="M98 126l110-49 135 59-110 51z" fill="currentColor" opacity=".13"/>
+    <path d="M113 126l98-43 119 52-97 45z" fill="white"/>
+    <path d="M123 125l90-39 110 49-90 41z" fill="currentColor" opacity=".2"/>
+    <path d="M54 106V88q0-8 8-8h39q9 0 12-7l8-17q3-7 11-7h32m120 2h33q8 0 8 9v17q0 7 8 7h48m-62 46h38q8 0 8-8v-12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4" opacity=".65"/>
+    <g fill="currentColor"><circle cx="134" cy="49" r="3"/><circle cx="325" cy="67" r="3"/><circle cx="54" cy="105" r="3"/><circle cx="357" cy="129" r="3"/><circle cx="83" cy="153" r="2"/><circle cx="372" cy="160" r="2"/><circle cx="295" cy="176" r="2"/></g>
+  </g>
+  <g id="tree">
+    <ellipse cy="1" rx="18" ry="6" fill="currentColor" opacity=".2"/>
+    <path d="M0 0v-21" stroke="currentColor" stroke-width="3.6"/>
+    <path d="M0-61c-10 0-17 31-15 42 3 13 26 13 30 0C17-30 10-61 0-61Z"/>
+    <path d="M0-61c9 5 17 48-3 51 30 4 16-50 3-51" fill="currentColor" opacity=".28"/>
+    <path d="M0-9v-30m0 15 7-9M0-19l-7-9" stroke="white" opacity=".45" fill="none" stroke-width="1.4"/>
+  </g>
+  <g id="tile">
+    <rect x="-19" y="-15" width="38" height="38" rx="12" fill="currentColor" opacity=".22" filter="url(#blur)"/>
+    <rect x="-19" y="-19" width="38" height="38" rx="11" stroke="currentColor" stroke-opacity=".24" fill="#fff"/>
+  </g>
+  <g id="wifi"><use xlink:href="#tile"/><path d="M-11-4q11-10 22 0M-7 1q7-7 14 0M-3 6q3-3 6 0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cy="10" r="1.5" fill="currentColor"/></g>
+  <g id="bulb"><use xlink:href="#tile"/><path d="M-3 5c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9zm0 3h6m-4 3h2" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></g>
+  <g id="switch"><use xlink:href="#tile"/><rect x="-9" y="-10" width="18" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M-4-4v3m8-3v3M-1 4h2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></g>
+  <g id="pane">
+    <rect width="24" height="32" rx="1" fill="url(#glass)" stroke="#fff" stroke-width="3"/>
+    <path d="M0 24L16 0H24L3 32H0" fill="white" opacity=".18"/>
+    <path d="M12 0v32M0 15h24" stroke="#d4eaff" stroke-width="1.6"/>
+  </g>
+  <g id="plant"><ellipse rx="15" ry="5" fill="currentColor" opacity=".2"/><circle cx="-4" cy="-6" r="9"/><circle cx="6" cy="-4" r="7"/></g>
+</defs>
+<g color="#427ff5">
+  <use xlink:href="#base"/>
+  <use xlink:href="#tree" transform="translate(139 120) scale(.94)" fill="url(#spruce)"/>
+  <path d="M138 142l45-21 19 12-42 19" fill="white"/>
+  <path d="M150 132V71l36-27 39 58v64Z" fill="#fafcff"/>
+  <path d="M225 166v-64l74-34v65z" fill="url(#shade)"/>
+  <path d="M225 115l74-34V62l-74 33" fill="#4f81e2" opacity=".25"/>
+  <path d="M147 76l40-26 42 66v-15l-42-61-40 28" fill="#bdd7ff"/>
+  <path d="M140 70l46-32 81-32 43 63-82 37-42-62-46 31" fill="#2a61cd"/>
+  <path d="M186 38l81-32 43 62-82 36Z" fill="url(#roof)"/>
+  <path d="M186 38l81-32m-75 41 81-32m-75 41 81-32m-75 41 81-33m-75 41 81-32m-75 41 81-33m-75 41 81-33" fill="none" stroke="white" opacity=".23" stroke-width="1.1"/>
+  <path d="M140 70l46-32 42 66" stroke="#97bdff" stroke-width="4" stroke-linejoin="round" fill="none"/>
+  <path d="M264 43V17l13-6v26" fill="#8bacdf"/><path d="M264 43V17l-14-6v13" fill="white"/><path d="M250 11l13-5 14 5-13 6" fill="#e4f3ff"/>
+  <circle cx="186" cy="75" r="8" fill="url(#glass)" stroke="#cfe2ff" stroke-width="3"/>
+  <g transform="matrix(1 .45 0 1 159 88)">
+    <path d="M-2 45v-45h22v45" fill="#c7dbf8"/>
+    <rect x="1" y="3" width="16" height="42" fill="url(#glass)"/>
+    <circle cx="13" cy="24" r="1.5" fill="white"/>
+    <use xlink:href="#pane" transform="translate(31 0) scale(.91)"/>
+    <path d="M-5 46h28v5H-5Z" fill="#a8c6f5"/>
+  </g>
+  <g transform="matrix(1 -.45 0 1 235 114)"><use xlink:href="#pane"/><use xlink:href="#pane" x="30"/></g>
+  <g fill="url(#spruce)"><use xlink:href="#tree" transform="translate(312 136) scale(.83)"/><use xlink:href="#plant" x="199" y="157"/><use xlink:href="#plant" x="286" y="145"/><use xlink:href="#plant" x="268" y="153"/><use xlink:href="#plant" x="128" y="132"/></g>
+  <use xlink:href="#bulb" x="85" y="80"/><use xlink:href="#wifi" x="328" y="44"/><use xlink:href="#switch" transform="translate(365 106) scale(.84)"/>
+</g>
+<g transform="translate(440)" color="#0bb59c">
+  <use xlink:href="#base"/>
+  <g fill="url(#leaf)"><use xlink:href="#tree" transform="translate(133 122) scale(.9)"/><use xlink:href="#tree" transform="translate(307 117) scale(.94)"/></g>
+  <path d="M158 153l58-26 27 13-58 25" fill="white"/>
+  <path d="M150 130V85l89 39v46Z" fill="white"/>
+  <path d="M239 170v-46l66-31v46Z" fill="url(#aqua)"/>
+  <path d="M145 82l72-32 94 41-72 33Z" fill="#e4fcf8"/>
+  <path d="M145 82v8l94 42v-8Z" fill="white"/><path d="M239 124v8l72-33v-8" fill="#7cc6c6"/>
+  <path d="M150 92l89 40 66-30v8l-66 30-89-40Z" fill="#327e94" opacity=".18"/>
+  <g transform="matrix(1 .445 0 1 157 98)">
+    <path d="M0 0h40v28H0Z" fill="url(#mint)"/><path d="M0 25L22 0h10L9 28H0" fill="white" opacity=".18"/>
+    <path d="M14 0v28M28 0v28" stroke="#e7fffc" stroke-width="2"/>
+    <path d="M49 36V0h22v36" fill="#137685"/><path d="M52 36V3h19v33" fill="url(#mint)"/><path d="M56 17v7" stroke="#fff" stroke-width="1.7"/>
+    <path d="M44 36h31v4H44z" fill="#91cfc9"/>
+  </g>
+  <g transform="matrix(1 -.455 0 1 248 137)">
+    <rect width="50" height="25" fill="url(#mint)"/><path d="M17 0v25M34 0v25" stroke="#fff" stroke-width="2.5"/>
+  </g>
+  <path d="M164 85V39l65 28v47Z" fill="white"/><path d="M229 114V67l60-27v47Z" fill="url(#aqua)"/>
+  <path d="M160 37l62-28 72 31-65 29Z" fill="#91e4db"/>
+  <path d="M160 37v9l69 31v-8Z" fill="#36c3b0"/><path d="M229 69v8l65-29v-8Z" fill="#0f9c94"/>
+  <path d="M160 37l62-28 72 31-65 29Z M173 37l49-22 58 25-51 23Z" fill-rule="evenodd" fill="#dffff9"/>
+  <path d="M173 37l49-22 58 25-51 23Z" fill="#39baae"/>
+  <path d="M181 40l41-19 51 22-44 20Z" fill="#74d8ca"/>
+  <g transform="matrix(1 .445 0 1 171 56)"><rect width="50" height="26" fill="url(#mint)"/><path d="M0 26L22 0h11L10 26" fill="white" opacity=".2"/><path d="M14 0v26M36 0v26" stroke="#fff" stroke-width="2"/></g>
+  <g transform="matrix(1 -.445 0 1 236 82)"><rect width="46" height="26" fill="url(#mint)"/><path d="M14 0v26M32 0v26" stroke="#cefff4" stroke-width="2"/></g>
+  <path d="M155 78l70 31 68-30v14l-68 31-70-31Z" fill="#89ebe0" opacity=".56" stroke="#46b6b4"/>
+  <path d="M155 78l70 31 68-30m-68 30v15" stroke="#e7fffc" stroke-width="2" fill="none"/>
+  <g fill="url(#leaf)"><use xlink:href="#plant" x="158" y="138"/><use xlink:href="#plant" x="174" y="146"/><use xlink:href="#plant" x="285" y="152"/><use xlink:href="#tree" transform="translate(313 143) scale(.6)"/></g>
+  <use xlink:href="#wifi" x="100" y="53"/><use xlink:href="#bulb" x="350" y="80"/><use xlink:href="#switch" transform="translate(64 108) scale(.84)"/>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "devices": [
+    {
+      "entity_id": "binary_sensor.new_entry_a",
+      "type": "contact_sensor",
+      "capabilities": {
+        "events": [
+          "contact_opened",
+          "contact_closed"
+        ],
+        "actions": []
+      }
+    },
+    {
+      "entity_id": "binary_sensor.new_entry_b",
+      "type": "contact_sensor",
+      "capabilities": {
+        "events": [
+          "contact_opened",
+          "contact_closed"
+        ],
+        "actions": []
+      }
+    },
+    {
+      "entity_id": "binary_sensor.new_radar",
+      "type": "motion_radar",
+      "capabilities": {
+        "events": [
+          "motion_detected",
+          "motion_cleared"
+        ],
+        "actions": []
+      }
+    },
+    {
+      "entity_id": "light.new_strip",
+      "type": "light_strip",
+      "capabilities": {
+        "events": [],
+        "actions": [
+          "turn_on",
+          "turn_off",
+          "color_temperature_blink"
+        ]
+      }
+    },
+    {
+      "entity_id": "sensor.new_camera",
+      "type": "camera",
+      "capabilities": {
+        "events": [],
+        "actions": [
+          "upload_short_video_to_cloud"
+        ]
+      }
+    }
+  ]
+}

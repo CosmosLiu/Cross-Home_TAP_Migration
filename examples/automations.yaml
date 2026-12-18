@@ -1,0 +1,68 @@
+- id: entry_open
+  alias: Entry door opens
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.entry_contact
+      from: 'off'
+      to: 'on'
+  conditions: []
+  actions:
+    - action: button.press
+      target:
+        entity_id: button.camera_upload
+  mode: queued
+  max: 10
+- id: back_open
+  alias: Back door opens
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.back_contact
+      from: 'off'
+      to: 'on'
+  conditions: []
+  actions:
+    - action: button.press
+      target:
+        entity_id: button.camera_upload
+  mode: queued
+  max: 10
+- id: motion_clear
+  alias: Turn off the lamp when motion clears
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.hall_motion
+      from: 'on'
+      to: 'off'
+  conditions: []
+  actions:
+    - action: light.turn_off
+      target:
+        entity_id: light.hall
+  mode: queued
+  max: 10
+- id: motion_detected
+  alias: Turn on the lamp when motion is detected
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.hall_motion
+      from: 'off'
+      to: 'on'
+  conditions: []
+  actions:
+    - action: light.turn_on
+      target:
+        entity_id: light.hall
+  mode: queued
+  max: 10
+- id: water_leak
+  alias: Flash the lamp on a leak
+  triggers:
+    - trigger: state
+      entity_id: binary_sensor.sink_leak
+      from: 'off'
+      to: 'on'
+  conditions: []
+  actions:
+    - action: script.flash_lamp
+  mode: queued
+  max: 10
